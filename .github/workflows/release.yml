@@ -17,7 +17,7 @@ concurrency:
 jobs:
   release:
     name: Release
-    uses: metio/ci/.github/workflows/maven-central-release.yml@ca68d4ecc3737498d4c1dba01bc18d92ecf5f627 # 2026.12.6061309
+    uses: metio/ci/.github/workflows/maven-central-release.yml@4606236fd6c0f96ed935768cdac76498c02f8c4e # 2026.12.7081219
     with:
       paths: pom.xml storage-units-dozer storage-units-eclipselink storage-units-gson storage-units-jackson storage-units-jakarta storage-units-mapstruct storage-units-model storage-units-modelmapper storage-units-mongodb storage-units-orika storage-units-simple
     secrets:
